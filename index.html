@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PORTFOLIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="navbar">
+    <div class="navbar-left">
+      <a id="logo-circle" href="#home">
+        <img src="IMG_0550.jpg" alt="logo">
+      </a>
+    </div>
+    <div class="navbar-right">
+      <a href="#home">HOME</a>
+      <a href="#aboutme">ABOUT ME</a>
+      <a href="#education">EDUCATION</a>
+      <a href="#hobbies">HOBBIES</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#certificate">CERTIFICATE</a>
+
+    </div>
+  </div>
+  <div id="home"></div>
+  <div class="separation"></div>
+
+  <div class="main">
+    <nav>
+      <span><img width="53" src="" alt=""></span>
+    </nav>
+    <div class="box"></div>
+    <div class="hero">
+      <div class="hero-text">
+        <h1>
+          Hi,<br>
+          <span style="color:white">I'm </span>
+          <span id="typing"></span>
+          <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+          <script>
+            document.addEventListener("DOMContentLoaded", function() {
+              new Typed("#typing", {
+          strings: ["Saloni Jha", "Fullstack Developer", "Python Developer", "Coder"],
+          typeSpeed: 100,
+          backSpeed: 50,
+          startDelay: 500,
+          backDelay: 2000,
+          loop: true,
+          cursorChar: "|",
+              });
+            });
+          </script>
+        </h1>
+      </div>
+      <div class="image-content">
+        <img src="IMG_0550.jpg" alt="Saloni Jha">
+      </div>
+    </div>
+    <div class="separation"></div>
+  </div>
+
+  <section class="first" id="aboutme">
+        <div>
+            <span>ABOUT ME</span>
+            <span>
+                Creative full-stack developer and Design Head at IoT Club, passionate about intuitive UI/UX and real-time web apps. Experienced in AWS data engineering, with a strong record in building user-focused safety and prediction systems. Skilled in teamwork, planning, and communication—ready to bring creativity and technical expertise to new challenges.
+
+            </span>
+        </div>
+
+        <div class="secImg">
+            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="">
+            <img src="port1.gif" alt="GIF Image" class="gif-img">
+        </div>
+    </section>
+    <div class="separation"></div>
+
+    <section class="education-section" id="education">
+  <h2>🎓 Education</h2>
+  <div class="education-cards">
+    <div class="edu-card">
+      <h3>11th CBSE</h3>
+      <p>Pratibha International School And JR college </p>
+    
+    </div>
+    <div class="edu-card">
+      <h3>12th CBSE</h3>
+      <p>Pratibha International School And JR college</p>
+      
+    </div>
+    <div class="edu-card">
+      <h3>BTECH CSE</h3>
+      <p>Pimpri Chinchwad University </p>
+      
+    </div>
+  </div>
+</section>
+
+
+    <div class="separation"></div>
+  <section class="first third" id="hobbies">
+        <div>
+            <span>MY HOBBIES</span>
+            <span>
+              I enjoy dancing, drawing, and content creation. These hobbies allow me to express my creativity, stay active, and share my ideas with others.
+            </span>
+        </div>
+
+        <div class="secImg">
+            <img src="img1.jpg" alt="">
+            <img src="video1.gif" alt="GIF Image" class="gif-img1">
+        </div>
+    </section>
+    <div class="separation"></div>
+
+    <section class="projects-section" id="projects">
+      <h1 style="text-align:center;">🚀 Projects</h1>
+      <div class="projects-cards">
+        <div class="project-card">
+          <div class="project-img-box">
+            <img src="credgenix.jpg" alt="CREDGENIX Project" class="project-img">
+          </div>
+          <div class="project-content">
+            <h3>CREDGENIX – AI Credit Card Recommendation Tool</h3>
+            <p class="project-desc">
+              Designed and implemented an AI-powered recommendation system using Azure OpenAI API to suggest credit cards for user-selected products. Focused on conversational UX and chatbot flow for an intuitive user experience. Incorporated recommendation logic to enhance personalization.
+            </p>
+            <div class="project-tools"><strong>Tools Used:</strong> Azure OpenAI API, Python, React</div>
+            <a href="#credgenix" target="_blank" class="project-link" title="View Project">
+              <span>Visit Website</span>
+              <span class="arrow">&#8599;</span>
+            </a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img-box">
+            <img src="saferide.jpg" alt="Safe Ride Project" class="project-img">
+          </div>
+          <div class="project-content">
+            <h3>Safe Ride – Women’s Safety App</h3>
+            <p class="project-desc">
+              Developed a location-enabled web application with SOS alert functionality, authentication, and interactive map view for women’s safety. Ensured secure back-end integration with real-time responsiveness and implemented front-end accessibility features for broader usability.
+            </p>
+            <div class="project-tools"><strong>Tools Used:</strong> HTML, CSS, JavaScript, React, Django, Google Maps API</div>
+            <a href="#saferide" target="_blank" class="project-link" title="View Project">
+              <span>Visit Website</span>
+              <span class="arrow">&#8599;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="separation"></div>
+
+  <section class="faq" id="certificate">
+  <h2>My Certificates</h2>
+
+  <div class="faqbox">
+  <span>Redhat</span>
+  <a href="https://drive.google.com/drive/folders/1q4uaX0FNo9bX9a5tr9uaw27MAx2SqTDx?usp=sharing" target="_blank" class="download-btn">Download</a>
+  </div>
+
+  <div class="faqbox">
+  <span>Coursera</span>
+  <a href="https://drive.google.com/drive/folders/1hGWPE5b0w4oWxzHdP44QEczndogBVH1K?usp=sharing" target="_blank" class="download-btn">Download</a>
+  </div>
+
+  <div class="faqbox">
+  <span>Oracle</span>
+  <a href="https://drive.google.com/drive/folders/1W_74XYCx9fSHHetMDogn2UKhSCV38KgR?usp=sharing" target="_blank" class="download-btn">Download</a>
+  </div>
+</section>
+
+    <div class="separation"></div>
+
+    <footer>
+    <div class="questions">
+         Contact me:
+    </div>
+    <div class="footer">
+        <div class="footer-item">
+            <h3>Contact</h3>
+            <a href="mailto:salonijhaaa108@gmail.com">📧Email:salonijhaaa108@gmail.com</a>
+            <a href="tel:+910000000000">📞 Phone  tel:+9100000000000</a>
+            <a href="www.linkedin.com/in/saloni-jhaaa" target="_blank">LinkedIn</a>
+            <a href="https://github.com/Salonijhaaaaa" target="_blank">GitHub</a>
+        </div>
+       
+
+        <div class="footer-item">
+            <h1>Download</h1>
+            <a href="portfolio/IIIC SALONI JHA RESUME .pdf" download>Download Resume</a>
+        </div>
+        </div>
+    </footer>
+</body>
+
+</html>
